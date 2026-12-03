@@ -1,5 +1,8 @@
 # RSA Game
 
+• Progetto: CryptoCity – Liceo Scientifico "Evangelista Torricelli" (Bolzano)
+• Classe e ruolo: Sviluppato da Anna Otero Prandini (classe 4E)
+• Docente referente: Prof.ssa Sara Terzoni (progetto vincitore dell'Atlante Italian Teacher Award 2026)
 RSA Game è un gioco sviluppato in Python per imparare le basi della crittografia RSA attraverso 9 livelli di difficoltà progressiva.
 
 L'obiettivo è risolvere gli esercizi proposti e scoprire il messaggio segreto finale: **RSAiseasy**.
